@@ -10,7 +10,7 @@
 
 I build web applications that bring together thoughtful interfaces and practical backend functionality. I enjoy turning ideas into working products, from designing the user experience to connecting data and application logic.
 
-My projects span full-stack development, property management, e-commerce, and data analytics. I’m also exploring machine learning through hands-on projects.
+My projects span full-stack development, property management, and data analytics. I’m also exploring machine learning through hands-on projects.
 
 ## Featured projects
 
@@ -19,7 +19,6 @@ My projects span full-stack development, property management, e-commerce, and da
 | [Ru’s Art Vault](https://github.com/SHAIKRUBINA1414/Online_Art_Gallery) | A Flask art gallery with artwork uploads, ratings, feedback moderation, an admin dashboard, and interactive art experiences. |
 | [Property Management System](https://github.com/SHAIKRUBINA1414/PMS) | A frontend for a property management application, with a [separate backend repository](https://github.com/SHAIKRUBINA1414/pmsbackend). |
 | [Customer Churn Analysis](https://github.com/SHAIKRUBINA1414/customer-churn-analysis-dashboard) | A dashboard for exploring customer churn data and presenting insights. |
-| [E-commerce](https://github.com/SHAIKRUBINA1414/Ecommerce) | A JavaScript e-commerce project focused on the online shopping experience. |
 | [Diabetes Prediction](https://github.com/SHAIKRUBINA1414/Diabetes_Prediction) | A notebook exploring machine learning for diabetes prediction. |
 
 ## Tools and technologies
