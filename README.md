@@ -2,7 +2,7 @@
 
 <img width="100%" alt="Shaik Rubina" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:4338CA,100:0F766E&height=210&section=header&text=Shaik%20Rubina&fontSize=52&fontColor=ffffff&fontAlignY=45" />
 
-**Software Engineer | Research Enthusiast | Data Analytics | Full Stack Development | Academic Research &amp; Innovation | KL Researchers Club**
+**Software Engineer Student| Research Enthusiast | Data Analytics | Full Stack Development | KL Researchers Club**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaikrubina1414/)
 
