@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" alt="Shaik Rubina — Full-stack developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:4338CA,100:0F766E&height=210&section=header&text=Shaik%20Rubina&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20developer%20%7C%20Creative%20technology&descSize=18&descAlignY=60" />
+<img width="100%" alt="Shaik Rubina" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:4338CA,100:0F766E&height=210&section=header&text=Shaik%20Rubina&fontSize=52&fontColor=ffffff&fontAlignY=45" />
+
+**Software Engineer | Research Enthusiast | Data Analytics | Full Stack Development | Academic Research &amp; Innovation | KL Researchers Club**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaikrubina1414/)
 
@@ -10,7 +12,7 @@
 
 I build web applications that bring together thoughtful interfaces and practical backend functionality. I enjoy turning ideas into working products, from designing the user experience to connecting data and application logic.
 
-My projects span full-stack development, property management, and data analytics. I’m also exploring machine learning through hands-on projects.
+I’m a Computer Science Engineering student with experience in AI-focused research and digital communication. I served as PR and Media Lead at KL Researchers Club and contributed to AI research and learning tasks during an internship at Academor.
 
 ## Featured projects
 
@@ -21,6 +23,9 @@ My projects span full-stack development, property management, and data analytics
 | [Customer Churn Analysis](https://github.com/SHAIKRUBINA1414/customer-churn-analysis-dashboard) | A dashboard for exploring customer churn data and presenting insights. |
 | [Diabetes Prediction](https://github.com/SHAIKRUBINA1414/Diabetes_Prediction) | A notebook exploring machine learning for diabetes prediction. |
 
+| [Study Sprint Planner](https://github.com/SHAIKRUBINA1414/study-sprint-planner) | A responsive study planner with session tracking, filters and browser storage. |
+| [Retail Sales Insights](https://github.com/SHAIKRUBINA1414/retail-sales-insights) | A Node.js tool that converts sales CSV data into an HTML analytics report, with automated tests. |
+
 ## Tools and technologies
 
 **Languages**
@@ -30,6 +35,10 @@ My projects span full-stack development, property management, and data analytics
 **Frameworks and data**
 
 ![Flask](https://img.shields.io/badge/Flask-242424?style=flat-square&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Additional tools**
+
+React, Spring Boot, MySQL, Power BI, Tableau and Excel.
 
 ## Let’s connect
 
