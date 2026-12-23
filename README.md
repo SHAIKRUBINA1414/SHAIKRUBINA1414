@@ -1,8 +1,10 @@
 <div align="center">
 
-<img width="100%" alt="Shaik Rubina" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:4338CA,100:0F766E&height=210&section=header&text=Shaik%20Rubina&fontSize=52&fontColor=ffffff&fontAlignY=45" />
+<img width="100%" alt="Shaik Rubina" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8D8E9,50:D9C9F2,100:BEEAE4&height=210&section=header&text=Shaik%20Rubina&fontSize=52&fontColor=49365F&fontAlignY=45" />
 
-**Software Engineer Student| Research Enthusiast | Data Analytics | Full Stack Development | KL Researchers Club**
+**Software Engineer | Research Enthusiast | Data Analytics | Full Stack Development | Academic Research &amp; Innovation | KL Researchers Club**
+
+![Animated pastel SR monogram](https://raw.githubusercontent.com/SHAIKRUBINA1414/SHAIKRUBINA1414/main/pastel-avatar.gif)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaikrubina1414/)
 
@@ -22,7 +24,6 @@ I’m a Computer Science Engineering student with experience in AI-focused resea
 | [Property Management System](https://github.com/SHAIKRUBINA1414/PMS) | A frontend for a property management application, with a [separate backend repository](https://github.com/SHAIKRUBINA1414/pmsbackend). |
 | [Customer Churn Analysis](https://github.com/SHAIKRUBINA1414/customer-churn-analysis-dashboard) | A dashboard for exploring customer churn data and presenting insights. |
 | [Diabetes Prediction](https://github.com/SHAIKRUBINA1414/Diabetes_Prediction) | A notebook exploring machine learning for diabetes prediction. |
-
 | [Study Sprint Planner](https://github.com/SHAIKRUBINA1414/study-sprint-planner) | A responsive study planner with session tracking, filters and browser storage. |
 | [Retail Sales Insights](https://github.com/SHAIKRUBINA1414/retail-sales-insights) | A Node.js tool that converts sales CSV data into an HTML analytics report, with automated tests. |
 
@@ -44,4 +45,4 @@ React, Spring Boot, MySQL, Power BI, Tableau and Excel.
 
 I’m interested in collaborating on web applications and data-driven projects. Connect with me on [LinkedIn](https://www.linkedin.com/in/shaikrubina1414/).
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:4338CA,100:0F766E&height=90&section=footer" />
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8D8E9,50:D9C9F2,100:BEEAE4&height=90&section=footer" />
