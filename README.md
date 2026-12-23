@@ -39,3 +39,5 @@ Computer Science Engineering student focused on full-stack development, machine 
 
 - **KL Researchers Club** · PR and Media Lead
 - **Academor** · Artificial Intelligence Intern
+
+I’m interested in collaborating on software, applied machine learning and data visualization projects.
