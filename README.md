@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Shaik Rubina" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8D8E9,50:D9C9F2,100:BEEAE4&height=210&section=header&text=Shaik%20Rubina&fontSize=52&fontColor=49365F&fontAlignY=45" />
+<img width="100%" alt="Shaik Rubina pastel portfolio banner" src="https://raw.githubusercontent.com/SHAIKRUBINA1414/SHAIKRUBINA1414/main/pastel-banner.png" />
 
 **Software Engineer | Research Enthusiast | Data Analytics | Full Stack Development | Academic Research &amp; Innovation | KL Researchers Club**
 
@@ -45,4 +45,4 @@ React, Spring Boot, MySQL, Power BI, Tableau and Excel.
 
 I’m interested in collaborating on web applications and data-driven projects. Connect with me on [LinkedIn](https://www.linkedin.com/in/shaikrubina1414/).
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8D8E9,50:D9C9F2,100:BEEAE4&height=90&section=footer" />
+---
