@@ -10,7 +10,7 @@ Computer Science Engineering student focused on full-stack development, machine 
 
 | Project | About |
 | --- | --- |
-| [CIT-Website](https://github.com/SHAIKRUBINA1414/CIT-Website) · private repository | Responsive corporate website built with Flask and JavaScript, featuring services, a contact form, a map and an AI assistant. |
+| [CIT-Website](https://github.com/SHAIKRUBINA1414/CIT-Website) · [Live demo](https://cit-website.onrender.com) | Responsive corporate website built with Flask and JavaScript, featuring services, a contact form, a map and an AI assistant. |
 | [Ru’s Art Vault](https://github.com/SHAIKRUBINA1414/Online_Art_Gallery) | Python and Flask art gallery with uploads, ratings, an admin dashboard and interactive art experiences. |
 | [Property Management System](https://github.com/SHAIKRUBINA1414/PMS) | Property management frontend with a [separate backend](https://github.com/SHAIKRUBINA1414/pmsbackend). |
 
@@ -39,5 +39,3 @@ Computer Science Engineering student focused on full-stack development, machine 
 
 - **KL Researchers Club** · PR and Media Lead
 - **Academor** · Artificial Intelligence Intern
-
-I’m interested in collaborating on software, applied machine learning and data visualization projects.
