@@ -18,7 +18,7 @@ Computer Science Engineering student focused on full-stack development, machine 
 
 | Project | About |
 | --- | --- |
-| [MailMuse · Email Agent Studio](https://github.com/SHAIKRUBINA1414/email-agent-studio) · [Live demo](https://shaiqrubina1414.github.io/email-agent-studio/) | Python email drafting agent with optional local AI, CSV batch generation and an interactive browser demo. |
+| [MailMuse · Email Agent Studio](https://github.com/SHAIKRUBINA1414/email-agent-studio) · [Live demo](https://shaikrubina1414.github.io/email-agent-studio/) | Python email drafting agent with optional local AI, CSV batch generation and an interactive browser demo. |
 | [Python ML Visualizer](https://github.com/SHAIKRUBINA1414/python-ml-visualizer) | Scikit-learn classification with evaluation metrics and an interactive 3D Plotly view. |
 | [Customer Churn Analysis](https://github.com/SHAIKRUBINA1414/customer-churn-analysis-dashboard) | Power BI dashboard exploring churn drivers and retention actions. |
 | [Diabetes Prediction](https://github.com/SHAIKRUBINA1414/Diabetes_Prediction) | Jupyter notebook exploring a machine-learning classification task. |
