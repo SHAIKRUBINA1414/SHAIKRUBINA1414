@@ -4,9 +4,10 @@
 
 **Software Engineer | Research Enthusiast | Data Analytics | Full Stack Development | Academic Research &amp; Innovation | KL Researchers Club**
 
-![Animated pastel SR monogram](https://raw.githubusercontent.com/SHAIKRUBINA1414/SHAIKRUBINA1414/main/pastel-avatar.gif)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaikrubina1414/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-49365F?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaikrubina1414/)
+
+**[Featured projects](#featured-projects) · [Toolkit](#tools-and-technologies) · [Connect](#lets-connect)**
 
 </div>
 
@@ -26,6 +27,7 @@ I’m a Computer Science Engineering student with experience in AI-focused resea
 | [Diabetes Prediction](https://github.com/SHAIKRUBINA1414/Diabetes_Prediction) | A notebook exploring machine learning for diabetes prediction. |
 | [Study Sprint Planner](https://github.com/SHAIKRUBINA1414/study-sprint-planner) | A responsive study planner with session tracking, filters and browser storage. |
 | [Retail Sales Insights](https://github.com/SHAIKRUBINA1414/retail-sales-insights) | A Node.js tool that converts sales CSV data into an HTML analytics report, with automated tests. |
+| [Python ML Visualizer](https://github.com/SHAIKRUBINA1414/python-ml-visualizer) | A Python classifier with scikit-learn, evaluation metrics and an interactive 3D Plotly visualization. |
 
 ## Tools and technologies
 
@@ -39,7 +41,7 @@ I’m a Computer Science Engineering student with experience in AI-focused resea
 
 **Additional tools**
 
-React, Spring Boot, MySQL, Power BI, Tableau and Excel.
+React, Spring Boot, MySQL, Power BI, Tableau, Excel, scikit-learn and Plotly.
 
 ## Let’s connect
 
